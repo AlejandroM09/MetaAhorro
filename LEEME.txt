@@ -1,0 +1,16 @@
+META DE AHORRO - Proyecto Android Studio (Java)
+
+CÓMO ABRIRLO
+1. Descomprime el ZIP.
+2. Android Studio > File > Open > selecciona la carpeta "MetaAhorro".
+3. Espera a que termine "Gradle Sync" (necesita internet la primera vez).
+   - Requiere JDK 17 (Android Studio Hedgehog o más nuevo ya lo incluye).
+   - Si pide instalar Android SDK 34, acepta.
+4. Presiona Run (▶) en un emulador o celular.
+
+CÓMO SE USA
+- "Establecer meta": nombre y cantidad objetivo.
+- Botón +: crear módulos (ej. Venta de garaje, Freelance).
+- Toca un módulo: registrar dinero que dejó / editar / eliminar.
+- La barra horizontal crece con el total de todos los módulos.
+  Verde normal mientras no llegues a la meta; verde llamativo al alcanzarla o superarla.
